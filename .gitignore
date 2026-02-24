@@ -1,0 +1,6 @@
+# Generated MCP configs (regenerate with ./sync-mcp.sh)
+.mcp.json
+.gemini/
+
+# OS
+.DS_Store

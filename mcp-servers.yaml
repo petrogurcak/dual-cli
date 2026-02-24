@@ -1,0 +1,20 @@
+# Shared MCP server definitions
+# Source of truth — sync-mcp.sh generates .mcp.json (Claude) and .gemini/settings.json (Gemini)
+#
+# Usage: ./sync-mcp.sh
+
+servers:
+  fetch:
+    command: npx
+    args:
+      - -y
+      - "@modelcontextprotocol/server-fetch"
+
+  # Add your MCP servers here:
+  #
+  # filesystem:
+  #   command: npx
+  #   args:
+  #     - -y
+  #     - "@modelcontextprotocol/server-filesystem"
+  #     - "/path/to/your/project"
